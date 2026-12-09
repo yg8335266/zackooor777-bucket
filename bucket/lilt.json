@@ -1,0 +1,13 @@
+{
+    "version": "0.6.1",
+    "description": "基于 MyGo 的 QQ音乐",
+    "homepage": "https://github.com/Amamiya23/Lilt",
+    "license": "AGPL-3.0",
+    "url": "https://github.com/Amamiya23/Lilt/releases/download/v0.6.1/lilt-0.6.1-windows-amd64.tar.gz",
+    "hash": "da69cd77ca6b23595c1897273821731d0d42680f4b6d35c7239668949b2f395f",
+    "innosetup": true,
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/Amamiya23/Lilt/releases/download/v$version/lilt-$version-windows-amd64.tar.gz"
+    }
+}
