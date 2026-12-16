@@ -17,6 +17,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Excavate
-        uses: ScoopInstaller/GithubActions@v3
+        uses: ScoopInstaller/GithubActions@v3.0.0
         env:
           SKIP_UPDATED: 1
